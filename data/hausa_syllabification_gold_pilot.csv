@@ -1,0 +1,92 @@
+word,gold_syllabified,category,notes
+baba,ba-ba,CV,kinship/common noun
+gida,gi-da,CV,common noun
+mata,ma-ta,CV,common noun
+nama,na-ma,CV,common noun
+zuma,zu-ma,CV,common noun
+gari,ga-ri,CV,common noun
+riga,ri-ga,CV,common noun
+jaka,ja-ka,CV,common noun
+kofa,ko-fa,CV,common noun
+ruwa,ru-wa,CV,common noun
+fara,fa-ra,CV,verb/adjective
+sani,sa-ni,CV,verb/name
+lari,la-ri,CV,personal name
+zafi,za-fi,CV,adjective
+kare,ka-re,CV,common noun
+goro,go-ro,CV,common noun
+biri,bi-ri,CV,common noun
+fito,fi-to,CV,verb
+zuba,zu-ba,CV,verb
+kira,ki-ra,CV,verb
+kujera,ku-je-ra,CV,loan/common noun
+takalma,ta-kal-ma,CVC,common noun
+makaranta,ma-ka-ran-ta,CVC,common noun
+rubutu,ru-bu-tu,CV,common noun
+karatu,ka-ra-tu,CV,common noun
+malami,ma-la-mi,CV,common noun
+dalibi,da-li-bi,CV,common noun
+talata,ta-la-ta,CV,weekday
+birni,bir-ni,CVC,common noun
+turmi,tur-mi,CVC,common noun
+kurmi,kur-mi,CVC,common noun
+girma,gir-ma,CVC,common noun
+hanci,han-ci,CVC,body part
+harshe,har-she,CVC,body part/language
+yatsa,ya-tsa,CV,body part with ts digraph
+farko,far-ko,CVC,ordinal/adverbial
+sarki,sar-ki,CVC,common noun/title
+mutum,mu-tum,CVC,common noun
+daɓɓa,daɓ-ɓa,CVC,geminate consonant
+tsuntsu,tsun-tsu,CVC,digraph onset
+shuka,shu-ka,CV,digraph onset
+shanu,sha-nu,CV,digraph onset
+tsada,tsa-da,CV,digraph onset
+tsoro,tso-ro,CV,digraph onset
+tsari,tsa-ri,CV,digraph onset
+kwana,kwa-na,CV,labialized onset
+kwando,kwan-do,CVC,labialized onset
+kwari,kwa-ri,CV,labialized onset
+kwalo,kwa-lo,CV,labialized onset
+gwani,gwa-ni,CV,labialized onset
+gwana,gwa-na,CV,labialized onset
+gwamna,gwam-na,CVC,labialized onset and medial cluster
+gyara,gya-ra,CV,palatalized onset
+gyale,gya-le,CV,palatalized onset
+kyauta,kyau-ta,CVV,diphthong nucleus
+kyale,kya-le,CV,palatalized onset
+ƙofa,ƙo-fa,CV,ejective consonant
+ƙasa,ƙa-sa,CV,ejective consonant
+ƙarfi,ƙar-fi,CVC,ejective consonant
+ƙwace,ƙwa-ce,CV,labialized ejective onset
+ƙwara,ƙwa-ra,CV,labialized ejective onset
+ƙyashin,ƙya-shin,CVC,palatalized ejective onset
+ɓera,ɓe-ra,CV,implosive consonant
+ɓarna,ɓar-na,CVC,implosive consonant
+ɗaki,ɗa-ki,CV,implosive consonant
+ɗanɗano,ɗan-ɗa-no,CVC,implosive consonant and coda
+ƴaƴa,ƴa-ƴa,CV,glottalized palatal consonant
+aiki,ai-ki,CVV,diphthong nucleus
+rauni,rau-ni,CVV,diphthong nucleus
+taura,tau-ra,CVV,diphthong nucleus
+saura,sau-ra,CVV,diphthong nucleus
+raanaa,raa-naa,CVV,long vowels written double
+doole,doo-le,CVV,long vowel written double
+yaa,yaa,CVV,long vowel written double
+baa,baa,CVV,long vowel written double
+kiifi,kii-fi,CVV,long vowel written double
+tuwo,tu-wo,CV,common noun
+mota,mo-ta,CV,loanword
+likita,li-ki-ta,CV,loanword/common noun
+firiji,fi-ri-ji,CV,loanword
+rediyo,re-di-yo,CV,loanword
+sikola,si-ko-la,CV,loanword
+talabijin,ta-la-bi-jin,CVC,loanword
+minista,mi-nis-ta,CVC,loanword
+asibiti,a-si-bi-ti,V-initial loanword
+adabi,a-da-bi,V-initial word
+abinci,a-bin-ci,V-initial word
+alƙalami,al-ƙa-la-mi,V-initial loanword
+alkawari,al-ka-wa-ri,V-initial loanword
+amfani,am-fa-ni,V-initial word
+arziki,ar-zi-ki,V-initial word

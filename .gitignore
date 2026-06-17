@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local/raw corpus material. Use only for candidate extraction unless licensing
+# permits redistribution.
+data/raw_drive/
+
+# Word/editor temporary files.
+~$*
+~WRL*.tmp
+
+# Large or duplicate generated package archives.
+*.zip
+
+# Earlier local drafts and source material not needed for the reproducible repo.
+Material/
+A Standard Hausa Syllabifier*.docx
+A Standard Hausa Syllabifie*.docx
+A Standard Hausa Syllabifie*.pdf
+A Rule-Based Hausa Syllabifier*.docx
+A_Rule-Based_Hausa_Syllabifier_JWAL.docx
+Hausa Syllabification Algorithm*.jpg
+Hausa Syllabification Algorithm*.png
+Hausa Syllabification Algorithm*.tif
