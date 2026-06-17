@@ -182,7 +182,7 @@ Figure 6. Prospective error-analysis categories for the expanded evaluation.
 
 The supplementary package for this article consists of the Python syllabifier, the web interface, the pilot gold-standard CSV file, the evaluation script, the figure-generation script, and the annotation guidelines. These materials should be submitted with the manuscript as supplementary files and archived in a public repository such as GitHub, Zenodo, or OSF before final publication.
 
-At the time of this draft, the local supplementary files are: syllabifier.py, app.py, evaluate_syllabifier.py, data/hausa_syllabification_gold_pilot.csv, ANNOTATION_GUIDELINES.md, SUPPLEMENTARY_MATERIALS_README.md, tools/build_figures.py, and tools/build_revised_manuscript.py. A permanent repository URL or DOI should be inserted here before submission: [INSERT REPOSITORY OR DOI URL].
+At the time of this draft, the local supplementary files are: syllabifier.py, app.py, evaluate_syllabifier.py, data/hausa_syllabification_gold_pilot.csv, ANNOTATION_GUIDELINES.md, SUPPLEMENTARY_MATERIALS_README.md, tools/build_figures.py, and tools/build_revised_manuscript.py. The current repository URL is: https://github.com/DamiAIExpert/A-Standard-Hausa-Syllabifier.
 
 The raw text corpus used to identify candidate Hausa word forms is treated as source material for annotation rather than as a redistributable syllabification dataset. Because some raw text sources may have copyright or licensing restrictions, the publicly released resource should contain derived word forms, syllabification labels, metadata, and annotation decisions rather than large redistributed passages unless the relevant permissions are clear.
 

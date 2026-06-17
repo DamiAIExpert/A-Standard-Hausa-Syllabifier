@@ -55,6 +55,9 @@ This regenerates:
 
 ## Repository/Archive Requirement
 
-Before journal submission, upload the supplementary package to GitHub, Zenodo, OSF, or an institutional repository and replace the manuscript placeholder:
+Repository:
 
-`[INSERT REPOSITORY OR DOI URL]`
+`https://github.com/DamiAIExpert/A-Standard-Hausa-Syllabifier`
+
+For final publication, also consider archiving a release on Zenodo, OSF, or an
+institutional repository to obtain a permanent DOI.

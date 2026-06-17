@@ -22,6 +22,7 @@ DOCX_OUT = ROOT / "A_Rule-Based_Hausa_Syllabifier_JWAL_REVISED.docx"
 MD_OUT = ROOT / "A_Rule-Based_Hausa_Syllabifier_JWAL_REVISED.md"
 COVER_OUT = ROOT / "JWAL_Resubmission_Cover_Letter.docx"
 FIGURES = ROOT / "figures"
+REPOSITORY_URL = "https://github.com/DamiAIExpert/A-Standard-Hausa-Syllabifier"
 
 
 TITLE = (
@@ -594,8 +595,7 @@ def build_sections(rows: list[dict[str, str]], report: dict[str, object]):
                     "app.py, evaluate_syllabifier.py, data/hausa_syllabification_gold_pilot.csv, "
                     "ANNOTATION_GUIDELINES.md, SUPPLEMENTARY_MATERIALS_README.md, tools/build_figures.py, "
                     "and tools/build_revised_manuscript.py. "
-                    "A permanent repository URL or DOI should be inserted here before submission: "
-                    "[INSERT REPOSITORY OR DOI URL]."
+                    f"The current repository URL is: {REPOSITORY_URL}."
                 ),
                 (
                     "The raw text corpus used to identify candidate Hausa word forms is treated as "
